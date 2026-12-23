@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-label="Fida Bangash, Laravel developer. Web and desktop apps for real businesses.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#18233b"/><stop offset=".6" stop-color="#0e1628"/><stop offset="1" stop-color="#070c17"/></linearGradient>
+    <radialGradient id="glow" cx=".84" cy=".3" r=".5"><stop offset="0" stop-color="#d2a75a" stop-opacity=".34"/><stop offset="1" stop-color="#d2a75a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ecd3a0"/><stop offset="1" stop-color="#d2a75a"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern>
+    <clipPath id="r"><rect width="1280" height="360" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+    <rect width="1280" height="360" fill="url(#bg)"/><rect width="1280" height="360" fill="url(#grid)"/><rect width="1280" height="360" fill="url(#glow)"/>
+    <text x="72" y="104" font-size="18" font-weight="700" letter-spacing="4" fill="#d2a75a">LARAVEL DEVELOPER</text>
+    <text x="69" y="182" font-size="72" font-weight="800" letter-spacing="-1.5" fill="#fff">Fida <tspan fill="url(#gold)">Bangash</tspan></text>
+    <text x="72" y="232" font-size="25" fill="#b6bfd1">Web and desktop apps for real businesses.</text>
+    <rect x="72" y="268" width="72" height="4" rx="2" fill="url(#gold)"/>
+    <g transform="translate(836 66)">
+      <rect width="372" height="228" rx="14" fill="#0a111f" stroke="#d2a75a" stroke-opacity=".4"/>
+      <circle cx="24" cy="22" r="5" fill="#e0665a"/><circle cx="42" cy="22" r="5" fill="#d2a75a"/><circle cx="60" cy="22" r="5" fill="#4fa67c"/>
+      <path d="M0 42H372" stroke="#fff" stroke-opacity=".08"/>
+      <g font-family="Consolas,'Courier New',monospace" font-size="17" fill="#dfe4ee">
+        <text x="24" y="78"><tspan fill="#d2a75a">if</tspan> (! $shop-&gt;online()) {</text>
+        <text x="58" y="108">$bill-&gt;<tspan fill="#ecd3a0">saveLocally</tspan>();</text>
+        <text x="24" y="138">}</text>
+        <text x="24" y="168">Sync::<tspan fill="#ecd3a0">whenOnline</tspan>($bill);</text>
+        <text x="24" y="202" fill="#8190ab">// the counter never stops</text>
+      </g>
+    </g>
+  </g>
+</svg>
