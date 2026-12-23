@@ -1,4 +1,4 @@
-<a href="https://sync.ibnesultan.com"><img src="assets/banner.svg" alt="Fida Bangash, Laravel developer. Web and desktop apps for real businesses." width="100%"></a>
+<a href="https://sync.ibnesultan.com"><img src="banner.svg" alt="Fida Bangash, Laravel developer. Web and desktop apps for real businesses." width="100%"></a>
 
 I build business software with **Laravel**: billing, stock, accounts and customer records, for the web and for Windows desktops. My main project is **SmartBiz**, a point of sale app that keeps a shop selling even when the internet is down.
 
@@ -6,12 +6,12 @@ I build business software with **Laravel**: billing, stock, accounts and custome
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/smartbiz-dashboard.png" alt="SmartBiz dashboard with sales and purchases chart"></td>
-    <td width="50%"><img src="assets/smartbiz-billing.png" alt="SmartBiz billing screen"></td>
+    <td width="50%"><img src="smartbiz-dashboard.png" alt="SmartBiz dashboard with sales and purchases chart"></td>
+    <td width="50%"><img src="smartbiz-billing.png" alt="SmartBiz billing screen"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="assets/smartbiz-report.png" alt="SmartBiz sales report"></td>
-    <td width="50%"><img src="assets/smartbiz-receipt.png" alt="SmartBiz receipt designer"></td>
+    <td width="50%"><img src="smartbiz-report.png" alt="SmartBiz sales report"></td>
+    <td width="50%"><img src="smartbiz-receipt.png" alt="SmartBiz receipt designer"></td>
   </tr>
 </table>
 
